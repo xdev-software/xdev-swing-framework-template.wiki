@@ -58,7 +58,7 @@ Some settings may require a public repository
 ## Repository Details
 Change the Repository Details/About
 * Add a description
-* Add a link (website) to the component on Vaadin Directory
+* Add a link (website) to the javadoc
 * Add some Topics/Labels, e.g. ``xdev``, ``framework``, ``xapi``, ...
 * Disable ``Packages`` (since we deploy directly to Maven Central)
 
