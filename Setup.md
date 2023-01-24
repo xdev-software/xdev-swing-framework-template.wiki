@@ -10,6 +10,9 @@ If you want to use this template do the following:
 ## Fill in the template
 * Replace ``xdev-swing-framework-template`` with the repository name
 * Check the Markdown files
+* If there is an important note for the users, add it to the Readme. Examples when to do so (e.g. for Database Adapters):
+  * If the adapter is only for read from the DB, but not write into it.
+  * If the adapter jdbc-driver does not exist on maven and therefore, users have to manually download the jdbc-driver from somewhere else.
 
 ## Repository Settings
 Some settings may require a public repository
