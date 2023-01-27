@@ -31,7 +31,6 @@ Some settings may require a public repository
 * Create and enable branch protection for
   * ``develop`` (Development-Branch)
   * ``master`` ("Current Release"-Branch)
-  * ``gh-pages`` (Online Hosted Documentation)
 
 ### Actions - General
 * Workflow permissions: "Read repository contents permission"
