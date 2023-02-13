@@ -20,6 +20,7 @@ Some settings may require a public repository
 ### General
 * Disable wikis (they are not used by us because the lack versioning and accessibility)
 * Disable discussions (issues are sufficient)
+* Disable projects (we have a "super"-project that already takes care of that - we don't need a separate project per repo)
 * Enable "Automatically delete head branches" (so that there are no "dead"-PR branches)
 * Enable "Limit how many branches and tags can be updated in a single push" (Up to 5)
 
